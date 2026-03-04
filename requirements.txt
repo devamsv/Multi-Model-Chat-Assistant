@@ -1,0 +1,7 @@
+python-dotenv>=1.0.1
+requests>=2.32.0
+streamlit
+openai
+google-generativeai
+groq
+pyperclip
